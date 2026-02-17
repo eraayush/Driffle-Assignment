@@ -36,12 +36,12 @@ export function SearchSection({ language, onSearch }: SearchSectionProps) {
         </p>
       </div>
 
-      <form onSubmit={handleSearch} className="w-full">
-        <div className="relative">
+      <form onSubmit={handleSearch} className="w-full flex flex-col sm:flex-row items-center justify-center gap-3">
+        <div className="relative w-full flex-1 max-w-lg">
           <div className="absolute left-4 top-1/2 -translate-y-1/2">
             <Search className="w-5 h-5 text-slate-400" />
           </div>
-
+  
           <input
             type="text"
             value={searchQuery}
@@ -64,7 +64,7 @@ export function SearchSection({ language, onSearch }: SearchSectionProps) {
 
         <button
           type="submit"
-          className="mt-4 w-full bg-linear-to-r from-blue-500 to-cyan-500 text-white font-semibold py-3 rounded-lg hover:from-blue-600 hover:to-cyan-600 transition-all shadow-lg hover:shadow-xl"
+          className="w-full h-13 sm:w-auto bg-linear-to-r px-4 from-blue-500 to-cyan-500 text-white font-semibold py-3 rounded-lg hover:from-blue-600 hover:to-cyan-600 transition-all shadow-lg hover:shadow-xl"
         >
           {getTranslation('search', language)}
         </button>
